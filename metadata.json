@@ -1,0 +1,8 @@
+
+{
+  "name": "Mausam - Nepal Weather Forecast",
+  "description": "A premium weather forecasting application for Nepal powered by Gemini AI with real-time search grounding and interactive data visualizations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
